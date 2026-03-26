@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mstoliarov-plugins",
+  "description": "Community Claude Code plugins by mstoliarov",
+  "owner": {
+    "name": "mstoliarov",
+    "email": "mstoliarov@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "statusbar",
+      "description": "Real-time status bar for Claude Code — context, usage, cost, RAM and more. No dependencies, auto-installs via SessionStart hook.",
+      "author": {
+        "name": "mstoliarov",
+        "email": "mstoliarov@gmail.com"
+      },
+      "source": "./plugins/statusbar",
+      "category": "productivity",
+      "homepage": "https://github.com/mstoliarov/statusbar-plugin"
+    }
+  ]
+}
