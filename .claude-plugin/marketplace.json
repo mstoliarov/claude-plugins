@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "mstoliarov-plugins",
+  "name": "mstoliarov-claude-plugins",
   "description": "Community Claude Code plugins by mstoliarov",
   "owner": {
     "name": "mstoliarov",
